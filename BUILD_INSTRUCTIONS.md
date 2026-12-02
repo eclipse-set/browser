@@ -5,9 +5,9 @@ First, instructions on how to work on the component locally using the Eclipse ID
 
 ## Prerequisites
 
-- A Java Development Kit 21
-- Maven (4.0.6) 
-- Eclipse IDE (2023-12)
+- A Java Development Kit 25
+- Maven (3.9.11) 
+- Eclipse IDE (2026-09)
 - Rust Toolchain (for Windows, either MSVC or MinGW, 1.67)
 
 # Development
